@@ -56,7 +56,7 @@ partage pas, partage ce dépôt.
 
 - Un Mac (testé avec une calculatrice) ou un PC Windows (compilé et vérifié par
   GitHub, pas encore essayé avec une calculatrice)
-- Une NumWorks **N0120** ou **N0115** avec la version officielle **26.4.0**
+- Une NumWorks **N0120** ou **N0115** avec la version officielle **26.4.1**
   (testé ; d'autres versions peuvent afficher « OFFICIAL UPGRADE REQUIRED »)
 - Un câble USB qui transfère les données
 
